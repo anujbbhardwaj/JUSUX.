@@ -1,0 +1,217 @@
+/* ==================== GLOBAL STYLES ==================== */
+* {
+  font-family: "Bitcount", system-ui; /* Global font style */
+}
+
+body {
+  background-color: white; /* Set white background */
+}
+
+/* ==================== CUSTOM CURSOR ==================== */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background-color: #f57c4a; /* Orange cursor color */
+  border-radius: 50%; /* Makes cursor circular */
+  pointer-events: none; /* Prevents blocking clicks */
+  transition: transform 0.1s ease; /* Smooth cursor movement */
+  z-index: 9999; /* Cursor stays on top */
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px #f57c4a, 0 0 20px #f57c4a; /* Glow effect */
+}
+
+/* ==================== NAVIGATION BAR ==================== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 2.5rem;
+  position: sticky; /* Sticky navbar on scroll */
+}
+
+h2 {
+  margin-left: 1.5rem; /* Logo spacing */
+}
+
+ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-decoration: none;
+}
+
+#inpt {
+  border: 1px solid black;
+  padding: 0.5vw 1.2vw;
+  border-radius: 50px;
+  margin-right: 1rem; /* Search input styling */
+}
+
+nav ul li {
+  padding: 0.5vw 1.2vw;
+  list-style: none;
+  font-size: 1.25rem;
+  transition: transform 0.3s ease; /* Hover zoom animation */
+  margin-right: 1rem;
+}
+
+nav ul li:hover {
+  transform: scale(1.1);
+  border: #121212 solid 1px;
+  border-radius: 2rem;
+}
+
+a:-webkit-any-link {
+  color: black;
+  cursor: pointer;
+  text-decoration: none; /* Remove underline from links */
+}
+
+/* ==================== HERO SECTION (PAGE 1 TOP) ==================== */
+.page1up {
+  display: flex;
+}
+
+.page1part1 {
+  width: 50%;
+  border-radius: 1.75rem;
+  margin: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-direction: column; /* Stack content vertically */
+}
+
+.btn {
+  margin-top: 4.5rem;
+  background-color: #fff5e8;
+  border: #f57c4a solid 1px;
+  border-radius: 1rem;
+  width: 350px;
+  height: 30px;
+  font-size: 1rem; /* Delivery button */
+}
+
+.page1part2 {
+  width: 50%;
+  border-radius: 1.75rem;
+  margin: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page1part2 .img1 {
+  width: 399px;
+  height: 500px;
+  padding-left: 10rem;
+  margin-left: 3rem;
+}
+
+.page1part12 {
+  font-size: 1.75rem;
+  margin-left: 4rem; /* Hero heading */
+}
+
+.span1, .span2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page1part13 {
+  margin-left: 4rem;
+  padding-bottom: 2rem; /* Subtext spacing */
+}
+
+/* ==================== BUTTONS ==================== */
+.btn1 {
+  background-color: #f4641c;
+  height: 4rem;
+  width: 4rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  margin-left: 4rem;
+}
+
+.btn2 {
+  color: white;
+  background-color: #f4641c;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 2rem;
+  width: 200px;
+  height: 4rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+
+.btn2 a {
+  color: white; /* White text in ADD TO CART button */
+}
+
+.page1part14 {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1rem;
+}
+
+.span3 {
+  display: flex;
+}
+
+.btn3 {
+  background-color: #fff5e8;
+  border: #f57c4a solid 1px;
+  border-radius: 2rem;
+  width: 250px;
+  height: 4rem;
+  font-size: 1.75rem;
+  color: #f57c4a;
+  cursor: pointer;
+  margin-left: 3.75rem; /* HOW IT WORKS button */
+}
+
+/* ==================== PRODUCT SECTION (PAGE 1 BOTTOM) ==================== */
+.img2 {
+  width: auto;
+  height: 150px; /* Product images */
+}
+
+.pag1down {
+  display: inline-flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.page1part3 {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.page1part31, .page1part32, .page1part33, .page1part34 {
+  display: inline-flex;
+  border: #cac9c9 solid 2px;
+  padding: 1rem 3rem;
+  border-radius: 1rem; /* Product card styling */
+}
+
+.page1part312, .page1part322, .page1part332, .page1part342 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Product info layout */
+}
+
+/* ==================== CONTAINER ==================== */
+.container {
+  width: 100%;
+  max-width: 1200px; /* Center content */
+  margin: 0 auto;
+  padding: 0 20px;
+}
